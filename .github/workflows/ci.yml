@@ -45,7 +45,7 @@ jobs:
         run: |
           python - <<'PY'
           from app.main import app
-          assert app.title == "ticketrouter API"
+          assert app.title == "TicketRouter API"
           print("Backend imports successfully.")
           PY
 
