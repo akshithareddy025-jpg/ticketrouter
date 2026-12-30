@@ -1,5 +1,5 @@
 
-name: TicketRouter CI
+name: ticketrouter CI
 
 on:
   push:
@@ -45,7 +45,7 @@ jobs:
         run: |
           python - <<'PY'
           from app.main import app
-          assert app.title == "TicketRouter API"
+          assert app.title == "ticketrouter API"
           print("Backend imports successfully.")
           PY
 
@@ -123,3 +123,6 @@ jobs:
             ghcr.io/${{ github.repository }}:latest
             ghcr.io/${{ github.repository }}:${{ github.sha }}
 
+
+# Trigger CI run
+# Trigger CI run
