@@ -120,8 +120,8 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/akshithareddy025-jpg/ticketrouter.git:latest
+            ghcr.io/akshithareddy025-jpg/ticketrouter.git:${{ github.sha }}
 
 
 # Trigger CI run
